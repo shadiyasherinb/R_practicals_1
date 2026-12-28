@@ -1,0 +1,2360 @@
+geo,country,iso3,region4,region6,income_group,year,happiness_score
+afg,Afghanistan,AFG,asia,south_asia,low_income,2008,3.724
+afg,Afghanistan,AFG,asia,south_asia,low_income,2009,4.402
+afg,Afghanistan,AFG,asia,south_asia,low_income,2010,4.758
+afg,Afghanistan,AFG,asia,south_asia,low_income,2011,3.832
+afg,Afghanistan,AFG,asia,south_asia,low_income,2012,3.783
+afg,Afghanistan,AFG,asia,south_asia,low_income,2013,3.572
+afg,Afghanistan,AFG,asia,south_asia,low_income,2014,3.131
+afg,Afghanistan,AFG,asia,south_asia,low_income,2015,3.983
+afg,Afghanistan,AFG,asia,south_asia,low_income,2016,4.22
+afg,Afghanistan,AFG,asia,south_asia,low_income,2017,2.662
+afg,Afghanistan,AFG,asia,south_asia,low_income,2018,2.694
+afg,Afghanistan,AFG,asia,south_asia,low_income,2019,2.375
+afg,Afghanistan,AFG,asia,south_asia,low_income,2021,2.436
+afg,Afghanistan,AFG,asia,south_asia,low_income,2022,1.281
+afg,Afghanistan,AFG,asia,south_asia,low_income,2023,1.446
+ago,Angola,AGO,africa,sub_saharan_africa,lower_middle_income,2011,5.589
+ago,Angola,AGO,africa,sub_saharan_africa,lower_middle_income,2012,4.36
+ago,Angola,AGO,africa,sub_saharan_africa,lower_middle_income,2013,3.937
+ago,Angola,AGO,africa,sub_saharan_africa,lower_middle_income,2014,3.795
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2007,4.634
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2009,5.485
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2010,5.269
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2011,5.867
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2012,5.51
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2013,4.551
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2014,4.814
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2015,4.607
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2016,4.511
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2017,4.64
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2018,5.004
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2019,4.995
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2020,5.365
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2021,5.255
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2022,5.212
+alb,Albania,ALB,europe,europe_central_asia,upper_middle_income,2023,5.445
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2006,6.734
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2009,6.866
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2010,7.097
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2011,7.119
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2012,7.218
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2013,6.621
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2014,6.54
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2015,6.568
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2016,6.831
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2017,7.039
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2018,6.604
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2019,6.711
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2020,6.458
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2021,6.733
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2022,6.738
+are,UAE,ARE,asia,middle_east_north_africa,high_income,2023,6.728
+arg,Argentina,ARG,americas,america,upper_middle_income,2006,6.313
+arg,Argentina,ARG,americas,america,upper_middle_income,2007,6.073
+arg,Argentina,ARG,americas,america,upper_middle_income,2008,5.961
+arg,Argentina,ARG,americas,america,upper_middle_income,2009,6.424
+arg,Argentina,ARG,americas,america,upper_middle_income,2010,6.441
+arg,Argentina,ARG,americas,america,upper_middle_income,2011,6.776
+arg,Argentina,ARG,americas,america,upper_middle_income,2012,6.468
+arg,Argentina,ARG,americas,america,upper_middle_income,2013,6.582
+arg,Argentina,ARG,americas,america,upper_middle_income,2014,6.671
+arg,Argentina,ARG,americas,america,upper_middle_income,2015,6.697
+arg,Argentina,ARG,americas,america,upper_middle_income,2016,6.427
+arg,Argentina,ARG,americas,america,upper_middle_income,2017,6.039
+arg,Argentina,ARG,americas,america,upper_middle_income,2018,5.793
+arg,Argentina,ARG,americas,america,upper_middle_income,2019,6.086
+arg,Argentina,ARG,americas,america,upper_middle_income,2020,5.901
+arg,Argentina,ARG,americas,america,upper_middle_income,2021,5.908
+arg,Argentina,ARG,americas,america,upper_middle_income,2022,6.261
+arg,Argentina,ARG,americas,america,upper_middle_income,2023,6.393
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2006,4.289
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2007,4.882
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2008,4.652
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2009,4.178
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2010,4.368
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2011,4.26
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2012,4.32
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2013,4.277
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2014,4.453
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2015,4.348
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2016,4.325
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2017,4.288
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2018,5.062
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2019,5.488
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2021,5.301
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2022,5.382
+arm,Armenia,ARM,europe,europe_central_asia,upper_middle_income,2023,5.679
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2005,7.341
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2007,7.285
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2008,7.254
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2010,7.45
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2011,7.406
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2012,7.196
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2013,7.364
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2014,7.289
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2015,7.309
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2016,7.25
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2017,7.257
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2018,7.177
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2019,7.234
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2020,7.137
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2021,7.112
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2022,7.035
+aus,Australia,AUS,asia,east_asia_pacific,high_income,2023,7.025
+aut,Austria,AUT,europe,europe_central_asia,high_income,2006,7.122
+aut,Austria,AUT,europe,europe_central_asia,high_income,2008,7.181
+aut,Austria,AUT,europe,europe_central_asia,high_income,2010,7.303
+aut,Austria,AUT,europe,europe_central_asia,high_income,2011,7.471
+aut,Austria,AUT,europe,europe_central_asia,high_income,2012,7.401
+aut,Austria,AUT,europe,europe_central_asia,high_income,2013,7.499
+aut,Austria,AUT,europe,europe_central_asia,high_income,2014,6.95
+aut,Austria,AUT,europe,europe_central_asia,high_income,2015,7.076
+aut,Austria,AUT,europe,europe_central_asia,high_income,2016,7.048
+aut,Austria,AUT,europe,europe_central_asia,high_income,2017,7.294
+aut,Austria,AUT,europe,europe_central_asia,high_income,2018,7.396
+aut,Austria,AUT,europe,europe_central_asia,high_income,2019,7.195
+aut,Austria,AUT,europe,europe_central_asia,high_income,2020,7.213
+aut,Austria,AUT,europe,europe_central_asia,high_income,2021,7.08
+aut,Austria,AUT,europe,europe_central_asia,high_income,2022,6.999
+aut,Austria,AUT,europe,europe_central_asia,high_income,2023,6.636
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2006,4.728
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2007,4.568
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2008,4.817
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2009,4.574
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2010,4.219
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2011,4.68
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2012,4.911
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2013,5.481
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2014,5.252
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2015,5.147
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2016,5.304
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2017,5.152
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2018,5.168
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2019,5.173
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2022,4.576
+aze,Azerbaijan,AZE,europe,europe_central_asia,upper_middle_income,2023,5.214
+bdi,Burundi,BDI,africa,sub_saharan_africa,low_income,2008,3.563
+bdi,Burundi,BDI,africa,sub_saharan_africa,low_income,2009,3.792
+bdi,Burundi,BDI,africa,sub_saharan_africa,low_income,2011,3.706
+bdi,Burundi,BDI,africa,sub_saharan_africa,low_income,2014,2.905
+bdi,Burundi,BDI,africa,sub_saharan_africa,low_income,2018,3.775
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2005,7.262
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2007,7.219
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2008,7.117
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2010,6.854
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2011,7.111
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2012,6.935
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2013,7.104
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2014,6.855
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2015,6.904
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2016,6.949
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2017,6.928
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2018,6.892
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2019,6.772
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2020,6.839
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2021,6.882
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2022,6.857
+bel,Belgium,BEL,europe,europe_central_asia,high_income,2023,6.944
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2006,3.33
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2008,3.667
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2011,3.87
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2012,3.193
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2013,3.479
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2014,3.347
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2015,3.625
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2016,4.007
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2017,4.853
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2018,5.82
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2019,4.976
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2020,4.408
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2021,4.493
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2022,4.217
+ben,Benin,BEN,africa,sub_saharan_africa,low_income,2023,4.42
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2006,3.801
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2007,4.017
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2008,3.846
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2010,4.036
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2011,4.785
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2012,3.955
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2013,3.326
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2014,3.481
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2015,4.419
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2016,4.206
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2017,4.647
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2018,4.927
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2019,4.741
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2020,4.64
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2021,4.636
+bfa,Burkina Faso,BFA,africa,sub_saharan_africa,low_income,2023,4.462
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2006,4.319
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2007,4.607
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2008,5.052
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2009,5.083
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2010,4.858
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2011,4.986
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2012,4.724
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2013,4.66
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2014,4.636
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2015,4.633
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2016,4.556
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2017,4.31
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2018,4.499
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2019,5.114
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2020,5.28
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2021,4.123
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2022,3.408
+bgd,Bangladesh,BGD,asia,south_asia,lower_middle_income,2023,4.114
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2007,3.844
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2010,3.912
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2011,3.875
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2012,4.222
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2013,3.993
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2014,4.438
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2015,4.865
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2016,4.838
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2017,5.097
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2018,5.099
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2019,5.108
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2020,5.598
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2021,5.422
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2022,5.378
+bgr,Bulgaria,BGR,europe,europe_central_asia,upper_middle_income,2023,5.59
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2009,5.701
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2010,5.937
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2011,4.824
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2012,5.027
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2013,6.69
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2014,6.165
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2015,6.007
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2016,6.17
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2017,6.227
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2019,7.098
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2020,6.173
+bhr,Bahrain,BHR,asia,middle_east_north_africa,high_income,2023,5.959
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2007,4.9
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2009,4.963
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2010,4.669
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2011,4.995
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2012,4.773
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2013,5.124
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2014,5.249
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2015,5.117
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2016,5.181
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2017,5.09
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2018,5.887
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2019,6.016
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2020,5.516
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2021,5.749
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2022,5.872
+bih,Bosnia and Herzegovina,BIH,europe,europe_central_asia,upper_middle_income,2023,6.009
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2006,5.658
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2007,5.617
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2008,5.463
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2009,5.564
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2010,5.526
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2011,5.225
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2012,5.749
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2013,5.876
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2014,5.812
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2015,5.719
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2016,5.178
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2017,5.553
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2018,5.234
+blr,Belarus,BLR,europe,europe_central_asia,upper_middle_income,2019,5.821
+blz,Belize,BLZ,americas,america,upper_middle_income,2007,6.451
+blz,Belize,BLZ,americas,america,upper_middle_income,2014,5.956
+bol,Bolivia,BOL,americas,america,lower_middle_income,2006,5.374
+bol,Bolivia,BOL,americas,america,lower_middle_income,2007,5.628
+bol,Bolivia,BOL,americas,america,lower_middle_income,2008,5.298
+bol,Bolivia,BOL,americas,america,lower_middle_income,2009,6.086
+bol,Bolivia,BOL,americas,america,lower_middle_income,2010,5.781
+bol,Bolivia,BOL,americas,america,lower_middle_income,2011,5.779
+bol,Bolivia,BOL,americas,america,lower_middle_income,2012,6.019
+bol,Bolivia,BOL,americas,america,lower_middle_income,2013,5.767
+bol,Bolivia,BOL,americas,america,lower_middle_income,2014,5.865
+bol,Bolivia,BOL,americas,america,lower_middle_income,2015,5.834
+bol,Bolivia,BOL,americas,america,lower_middle_income,2016,5.77
+bol,Bolivia,BOL,americas,america,lower_middle_income,2017,5.651
+bol,Bolivia,BOL,americas,america,lower_middle_income,2018,5.916
+bol,Bolivia,BOL,americas,america,lower_middle_income,2019,5.674
+bol,Bolivia,BOL,americas,america,lower_middle_income,2020,5.559
+bol,Bolivia,BOL,americas,america,lower_middle_income,2021,5.569
+bol,Bolivia,BOL,americas,america,lower_middle_income,2022,5.929
+bol,Bolivia,BOL,americas,america,lower_middle_income,2023,5.86
+bra,Brazil,BRA,americas,america,upper_middle_income,2005,6.637
+bra,Brazil,BRA,americas,america,upper_middle_income,2007,6.321
+bra,Brazil,BRA,americas,america,upper_middle_income,2008,6.691
+bra,Brazil,BRA,americas,america,upper_middle_income,2009,7.001
+bra,Brazil,BRA,americas,america,upper_middle_income,2010,6.837
+bra,Brazil,BRA,americas,america,upper_middle_income,2011,7.038
+bra,Brazil,BRA,americas,america,upper_middle_income,2012,6.66
+bra,Brazil,BRA,americas,america,upper_middle_income,2013,7.14
+bra,Brazil,BRA,americas,america,upper_middle_income,2014,6.981
+bra,Brazil,BRA,americas,america,upper_middle_income,2015,6.547
+bra,Brazil,BRA,americas,america,upper_middle_income,2016,6.375
+bra,Brazil,BRA,americas,america,upper_middle_income,2017,6.333
+bra,Brazil,BRA,americas,america,upper_middle_income,2018,6.191
+bra,Brazil,BRA,americas,america,upper_middle_income,2019,6.451
+bra,Brazil,BRA,americas,america,upper_middle_income,2020,6.11
+bra,Brazil,BRA,americas,america,upper_middle_income,2021,6.01
+bra,Brazil,BRA,americas,america,upper_middle_income,2022,6.257
+bra,Brazil,BRA,americas,america,upper_middle_income,2023,6.553
+btn,Bhutan,BTN,asia,south_asia,lower_middle_income,2013,5.569
+btn,Bhutan,BTN,asia,south_asia,lower_middle_income,2014,4.939
+btn,Bhutan,BTN,asia,south_asia,lower_middle_income,2015,5.082
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2006,4.739
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2008,5.451
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2010,3.553
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2011,3.52
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2012,4.836
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2013,4.128
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2014,4.031
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2015,3.762
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2016,3.499
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2017,3.505
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2018,3.461
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2019,3.471
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2022,3.435
+bwa,Botswana,BWA,africa,sub_saharan_africa,upper_middle_income,2023,3.332
+caf,Central African Republic,CAF,africa,sub_saharan_africa,low_income,2007,4.16
+caf,Central African Republic,CAF,africa,sub_saharan_africa,low_income,2010,3.568
+caf,Central African Republic,CAF,africa,sub_saharan_africa,low_income,2011,3.678
+caf,Central African Republic,CAF,africa,sub_saharan_africa,low_income,2016,2.693
+caf,Central African Republic,CAF,africa,sub_saharan_africa,low_income,2017,3.476
+can,Canada,CAN,americas,america,high_income,2005,7.418
+can,Canada,CAN,americas,america,high_income,2007,7.482
+can,Canada,CAN,americas,america,high_income,2008,7.486
+can,Canada,CAN,americas,america,high_income,2009,7.488
+can,Canada,CAN,americas,america,high_income,2010,7.65
+can,Canada,CAN,americas,america,high_income,2011,7.426
+can,Canada,CAN,americas,america,high_income,2012,7.415
+can,Canada,CAN,americas,america,high_income,2013,7.594
+can,Canada,CAN,americas,america,high_income,2014,7.304
+can,Canada,CAN,americas,america,high_income,2015,7.413
+can,Canada,CAN,americas,america,high_income,2016,7.245
+can,Canada,CAN,americas,america,high_income,2017,7.415
+can,Canada,CAN,americas,america,high_income,2018,7.175
+can,Canada,CAN,americas,america,high_income,2019,7.109
+can,Canada,CAN,americas,america,high_income,2020,7.025
+can,Canada,CAN,americas,america,high_income,2021,6.939
+can,Canada,CAN,americas,america,high_income,2022,6.918
+can,Canada,CAN,americas,america,high_income,2023,6.841
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2006,7.473
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2009,7.525
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2012,7.776
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2014,7.493
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2015,7.572
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2016,7.459
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2017,7.474
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2018,7.509
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2019,7.694
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2020,7.508
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2021,7.328
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2022,6.884
+che,Switzerland,CHE,europe,europe_central_asia,high_income,2023,6.969
+chl,Chile,CHL,americas,america,high_income,2006,6.063
+chl,Chile,CHL,americas,america,high_income,2007,5.698
+chl,Chile,CHL,americas,america,high_income,2008,5.789
+chl,Chile,CHL,americas,america,high_income,2009,6.494
+chl,Chile,CHL,americas,america,high_income,2010,6.636
+chl,Chile,CHL,americas,america,high_income,2011,6.526
+chl,Chile,CHL,americas,america,high_income,2012,6.599
+chl,Chile,CHL,americas,america,high_income,2013,6.74
+chl,Chile,CHL,americas,america,high_income,2014,6.844
+chl,Chile,CHL,americas,america,high_income,2015,6.533
+chl,Chile,CHL,americas,america,high_income,2016,6.579
+chl,Chile,CHL,americas,america,high_income,2017,6.32
+chl,Chile,CHL,americas,america,high_income,2018,6.436
+chl,Chile,CHL,americas,america,high_income,2019,5.942
+chl,Chile,CHL,americas,america,high_income,2020,6.151
+chl,Chile,CHL,americas,america,high_income,2021,6.436
+chl,Chile,CHL,americas,america,high_income,2022,6.415
+chl,Chile,CHL,americas,america,high_income,2023,6.23
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2006,4.56
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2007,4.863
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2008,4.846
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2009,4.454
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2010,4.653
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2011,5.037
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2012,5.095
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2013,5.241
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2014,5.196
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2015,5.304
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2016,5.325
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2017,5.099
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2018,5.131
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2019,5.144
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2020,5.771
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2021,5.863
+chn,China,CHN,asia,east_asia_pacific,upper_middle_income,2023,6.145
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2009,4.197
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2013,3.739
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2014,3.57
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2015,4.445
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2016,4.543
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2017,5.038
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2018,5.268
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2019,5.392
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2020,5.257
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2021,5.056
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2022,4.849
+civ,Cote d'Ivoire,CIV,africa,sub_saharan_africa,lower_middle_income,2023,5.337
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2006,3.851
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2007,4.35
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2008,4.292
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2009,4.741
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2010,4.554
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2011,4.434
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2012,4.245
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2013,4.271
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2014,4.24
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2015,5.038
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2016,4.816
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2017,5.074
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2018,5.251
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2019,4.937
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2020,5.241
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2021,4.963
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2022,4.712
+cmr,Cameroon,CMR,africa,sub_saharan_africa,lower_middle_income,2023,4.946
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2009,3.984
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2011,4.517
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2012,4.639
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2013,4.497
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2014,4.414
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2015,3.903
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2016,4.522
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2017,4.311
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2022,3.207
+cod,"Congo, Dem. Rep.",COD,africa,sub_saharan_africa,low_income,2023,3.383
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2008,3.82
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2011,4.51
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2012,3.919
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2013,3.955
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2014,4.056
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2015,4.691
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2016,4.119
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2017,4.884
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2018,5.49
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2019,5.213
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2020,5.079
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2021,4.921
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2022,5.805
+cog,"Congo, Rep.",COG,africa,sub_saharan_africa,lower_middle_income,2023,4.954
+col,Colombia,COL,americas,america,upper_middle_income,2006,6.025
+col,Colombia,COL,americas,america,upper_middle_income,2007,6.138
+col,Colombia,COL,americas,america,upper_middle_income,2008,6.168
+col,Colombia,COL,americas,america,upper_middle_income,2009,6.272
+col,Colombia,COL,americas,america,upper_middle_income,2010,6.408
+col,Colombia,COL,americas,america,upper_middle_income,2011,6.464
+col,Colombia,COL,americas,america,upper_middle_income,2012,6.375
+col,Colombia,COL,americas,america,upper_middle_income,2013,6.607
+col,Colombia,COL,americas,america,upper_middle_income,2014,6.449
+col,Colombia,COL,americas,america,upper_middle_income,2015,6.388
+col,Colombia,COL,americas,america,upper_middle_income,2016,6.234
+col,Colombia,COL,americas,america,upper_middle_income,2017,6.157
+col,Colombia,COL,americas,america,upper_middle_income,2018,5.984
+col,Colombia,COL,americas,america,upper_middle_income,2019,6.35
+col,Colombia,COL,americas,america,upper_middle_income,2020,5.709
+col,Colombia,COL,americas,america,upper_middle_income,2021,5.29
+col,Colombia,COL,americas,america,upper_middle_income,2022,5.892
+col,Colombia,COL,americas,america,upper_middle_income,2023,5.904
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2009,3.476
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2010,3.812
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2011,3.838
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2012,3.956
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2018,3.973
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2019,4.609
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2022,3.545
+com,Comoros,COM,africa,sub_saharan_africa,lower_middle_income,2023,3.588
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2006,7.082
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2007,7.432
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2008,6.851
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2009,7.615
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2010,7.271
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2011,7.229
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2012,7.272
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2013,7.158
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2014,7.247
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2015,6.854
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2016,7.136
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2017,7.225
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2018,7.141
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2019,6.998
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2020,6.338
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2021,6.408
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2022,7.077
+cri,Costa Rica,CRI,americas,america,upper_middle_income,2023,7.384
+cub,Cuba,CUB,americas,america,upper_middle_income,2006,5.418
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2006,6.238
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2009,6.833
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2010,6.387
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2011,6.69
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2012,6.181
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2013,5.439
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2014,5.627
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2015,5.439
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2016,5.795
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2017,6.062
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2018,6.276
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2019,6.137
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2020,6.26
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2021,6.269
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2022,5.865
+cyp,Cyprus,CYP,europe,europe_central_asia,high_income,2023,6.071
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2005,6.439
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2007,6.5
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2010,6.25
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2011,6.331
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2012,6.334
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2013,6.698
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2014,6.484
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2015,6.608
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2016,6.736
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2017,6.79
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2018,7.034
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2020,6.897
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2021,6.942
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2022,6.695
+cze,Czech Republic,CZE,europe,europe_central_asia,high_income,2023,6.827
+deu,Germany,DEU,europe,europe_central_asia,high_income,2005,6.62
+deu,Germany,DEU,europe,europe_central_asia,high_income,2007,6.417
+deu,Germany,DEU,europe,europe_central_asia,high_income,2008,6.522
+deu,Germany,DEU,europe,europe_central_asia,high_income,2009,6.641
+deu,Germany,DEU,europe,europe_central_asia,high_income,2010,6.725
+deu,Germany,DEU,europe,europe_central_asia,high_income,2011,6.621
+deu,Germany,DEU,europe,europe_central_asia,high_income,2012,6.702
+deu,Germany,DEU,europe,europe_central_asia,high_income,2013,6.965
+deu,Germany,DEU,europe,europe_central_asia,high_income,2014,6.984
+deu,Germany,DEU,europe,europe_central_asia,high_income,2015,7.037
+deu,Germany,DEU,europe,europe_central_asia,high_income,2016,6.874
+deu,Germany,DEU,europe,europe_central_asia,high_income,2017,7.074
+deu,Germany,DEU,europe,europe_central_asia,high_income,2018,7.118
+deu,Germany,DEU,europe,europe_central_asia,high_income,2019,7.035
+deu,Germany,DEU,europe,europe_central_asia,high_income,2020,7.312
+deu,Germany,DEU,europe,europe_central_asia,high_income,2021,6.755
+deu,Germany,DEU,europe,europe_central_asia,high_income,2022,6.608
+deu,Germany,DEU,europe,europe_central_asia,high_income,2023,6.792
+dji,Djibouti,DJI,africa,middle_east_north_africa,lower_middle_income,2008,5.009
+dji,Djibouti,DJI,africa,middle_east_north_africa,lower_middle_income,2009,4.906
+dji,Djibouti,DJI,africa,middle_east_north_africa,lower_middle_income,2010,5.006
+dji,Djibouti,DJI,africa,middle_east_north_africa,lower_middle_income,2011,4.369
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2005,8.019
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2007,7.834
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2008,7.971
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2009,7.683
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2010,7.771
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2011,7.788
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2012,7.52
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2013,7.589
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2014,7.508
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2015,7.514
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2016,7.558
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2017,7.594
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2018,7.649
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2019,7.693
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2020,7.515
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2021,7.699
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2022,7.545
+dnk,Denmark,DNK,europe,europe_central_asia,high_income,2023,7.504
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2006,5.088
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2007,5.081
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2008,4.842
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2009,5.432
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2010,4.735
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2011,5.397
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2012,4.753
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2013,5.016
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2014,5.387
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2015,5.062
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2016,5.239
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2017,5.605
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2018,5.433
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2019,6.004
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2020,5.168
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2021,6.031
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2022,5.518
+dom,Dominican Republic,DOM,americas,america,upper_middle_income,2023,5.921
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2010,5.464
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2011,5.317
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2012,5.605
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2014,6.355
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2016,5.341
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2017,5.249
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2018,5.043
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2019,4.745
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2020,5.438
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2021,5.217
+dza,Algeria,DZA,africa,middle_east_north_africa,upper_middle_income,2022,5.538
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2006,5.024
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2007,4.996
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2008,5.297
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2009,6.022
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2010,5.838
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2011,5.795
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2012,5.961
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2013,6.019
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2014,5.946
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2015,5.964
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2016,6.115
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2017,5.84
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2018,6.128
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2019,5.809
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2020,5.354
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2021,5.435
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2022,5.887
+ecu,Ecuador,ECU,americas,america,upper_middle_income,2023,5.852
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2005,5.168
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2007,5.541
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2008,4.632
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2009,5.066
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2010,4.669
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2011,4.174
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2012,4.204
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2013,3.559
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2014,4.885
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2015,4.763
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2016,4.557
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2017,3.929
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2018,4.005
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2019,4.328
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2020,4.472
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2021,4.026
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2022,4.024
+egy,Egypt,EGY,africa,middle_east_north_africa,lower_middle_income,2023,3.881
+esp,Spain,ESP,europe,europe_central_asia,high_income,2005,7.153
+esp,Spain,ESP,europe,europe_central_asia,high_income,2007,6.995
+esp,Spain,ESP,europe,europe_central_asia,high_income,2008,7.294
+esp,Spain,ESP,europe,europe_central_asia,high_income,2009,6.199
+esp,Spain,ESP,europe,europe_central_asia,high_income,2010,6.188
+esp,Spain,ESP,europe,europe_central_asia,high_income,2011,6.518
+esp,Spain,ESP,europe,europe_central_asia,high_income,2012,6.291
+esp,Spain,ESP,europe,europe_central_asia,high_income,2013,6.15
+esp,Spain,ESP,europe,europe_central_asia,high_income,2014,6.456
+esp,Spain,ESP,europe,europe_central_asia,high_income,2015,6.381
+esp,Spain,ESP,europe,europe_central_asia,high_income,2016,6.319
+esp,Spain,ESP,europe,europe_central_asia,high_income,2017,6.23
+esp,Spain,ESP,europe,europe_central_asia,high_income,2018,6.513
+esp,Spain,ESP,europe,europe_central_asia,high_income,2019,6.457
+esp,Spain,ESP,europe,europe_central_asia,high_income,2020,6.502
+esp,Spain,ESP,europe,europe_central_asia,high_income,2021,6.47
+esp,Spain,ESP,europe,europe_central_asia,high_income,2022,6.337
+esp,Spain,ESP,europe,europe_central_asia,high_income,2023,6.456
+est,Estonia,EST,europe,europe_central_asia,high_income,2006,5.371
+est,Estonia,EST,europe,europe_central_asia,high_income,2007,5.332
+est,Estonia,EST,europe,europe_central_asia,high_income,2008,5.452
+est,Estonia,EST,europe,europe_central_asia,high_income,2009,5.138
+est,Estonia,EST,europe,europe_central_asia,high_income,2011,5.487
+est,Estonia,EST,europe,europe_central_asia,high_income,2012,5.364
+est,Estonia,EST,europe,europe_central_asia,high_income,2013,5.367
+est,Estonia,EST,europe,europe_central_asia,high_income,2014,5.556
+est,Estonia,EST,europe,europe_central_asia,high_income,2015,5.629
+est,Estonia,EST,europe,europe_central_asia,high_income,2016,5.65
+est,Estonia,EST,europe,europe_central_asia,high_income,2017,5.938
+est,Estonia,EST,europe,europe_central_asia,high_income,2018,6.091
+est,Estonia,EST,europe,europe_central_asia,high_income,2019,6.035
+est,Estonia,EST,europe,europe_central_asia,high_income,2020,6.453
+est,Estonia,EST,europe,europe_central_asia,high_income,2021,6.554
+est,Estonia,EST,europe,europe_central_asia,high_income,2022,6.357
+est,Estonia,EST,europe,europe_central_asia,high_income,2023,6.43
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2012,4.561
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2013,4.445
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2014,4.507
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2015,4.573
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2016,4.298
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2017,4.18
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2018,4.379
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2019,4.1
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2020,4.549
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2022,3.628
+eth,Ethiopia,ETH,africa,sub_saharan_africa,low_income,2023,4.093
+fin,Finland,FIN,europe,europe_central_asia,high_income,2006,7.672
+fin,Finland,FIN,europe,europe_central_asia,high_income,2008,7.671
+fin,Finland,FIN,europe,europe_central_asia,high_income,2010,7.393
+fin,Finland,FIN,europe,europe_central_asia,high_income,2011,7.354
+fin,Finland,FIN,europe,europe_central_asia,high_income,2012,7.42
+fin,Finland,FIN,europe,europe_central_asia,high_income,2013,7.445
+fin,Finland,FIN,europe,europe_central_asia,high_income,2014,7.385
+fin,Finland,FIN,europe,europe_central_asia,high_income,2015,7.448
+fin,Finland,FIN,europe,europe_central_asia,high_income,2016,7.66
+fin,Finland,FIN,europe,europe_central_asia,high_income,2017,7.788
+fin,Finland,FIN,europe,europe_central_asia,high_income,2018,7.858
+fin,Finland,FIN,europe,europe_central_asia,high_income,2019,7.78
+fin,Finland,FIN,europe,europe_central_asia,high_income,2020,7.889
+fin,Finland,FIN,europe,europe_central_asia,high_income,2021,7.794
+fin,Finland,FIN,europe,europe_central_asia,high_income,2022,7.729
+fin,Finland,FIN,europe,europe_central_asia,high_income,2023,7.699
+fra,France,FRA,europe,europe_central_asia,high_income,2005,7.093
+fra,France,FRA,europe,europe_central_asia,high_income,2006,6.583
+fra,France,FRA,europe,europe_central_asia,high_income,2008,7.008
+fra,France,FRA,europe,europe_central_asia,high_income,2009,6.283
+fra,France,FRA,europe,europe_central_asia,high_income,2010,6.798
+fra,France,FRA,europe,europe_central_asia,high_income,2011,6.959
+fra,France,FRA,europe,europe_central_asia,high_income,2012,6.649
+fra,France,FRA,europe,europe_central_asia,high_income,2013,6.667
+fra,France,FRA,europe,europe_central_asia,high_income,2014,6.467
+fra,France,FRA,europe,europe_central_asia,high_income,2015,6.358
+fra,France,FRA,europe,europe_central_asia,high_income,2016,6.475
+fra,France,FRA,europe,europe_central_asia,high_income,2017,6.635
+fra,France,FRA,europe,europe_central_asia,high_income,2018,6.666
+fra,France,FRA,europe,europe_central_asia,high_income,2019,6.69
+fra,France,FRA,europe,europe_central_asia,high_income,2020,6.714
+fra,France,FRA,europe,europe_central_asia,high_income,2021,6.656
+fra,France,FRA,europe,europe_central_asia,high_income,2022,6.614
+fra,France,FRA,europe,europe_central_asia,high_income,2023,6.557
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2011,4.255
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2012,3.972
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2013,3.8
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2014,3.918
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2015,4.661
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2016,4.832
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2017,4.782
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2018,4.783
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2019,4.914
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2020,4.887
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2021,5.075
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2022,5.14
+gab,Gabon,GAB,africa,sub_saharan_africa,upper_middle_income,2023,5.104
+gbr,UK,GBR,europe,europe_central_asia,high_income,2005,6.984
+gbr,UK,GBR,europe,europe_central_asia,high_income,2007,6.802
+gbr,UK,GBR,europe,europe_central_asia,high_income,2008,6.986
+gbr,UK,GBR,europe,europe_central_asia,high_income,2009,6.907
+gbr,UK,GBR,europe,europe_central_asia,high_income,2010,7.029
+gbr,UK,GBR,europe,europe_central_asia,high_income,2011,6.869
+gbr,UK,GBR,europe,europe_central_asia,high_income,2012,6.881
+gbr,UK,GBR,europe,europe_central_asia,high_income,2013,6.918
+gbr,UK,GBR,europe,europe_central_asia,high_income,2014,6.758
+gbr,UK,GBR,europe,europe_central_asia,high_income,2015,6.515
+gbr,UK,GBR,europe,europe_central_asia,high_income,2016,6.824
+gbr,UK,GBR,europe,europe_central_asia,high_income,2017,7.103
+gbr,UK,GBR,europe,europe_central_asia,high_income,2018,7.233
+gbr,UK,GBR,europe,europe_central_asia,high_income,2019,7.157
+gbr,UK,GBR,europe,europe_central_asia,high_income,2020,6.798
+gbr,UK,GBR,europe,europe_central_asia,high_income,2021,6.867
+gbr,UK,GBR,europe,europe_central_asia,high_income,2022,6.722
+gbr,UK,GBR,europe,europe_central_asia,high_income,2023,6.658
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2006,3.675
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2007,3.707
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2008,4.156
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2009,3.801
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2010,4.102
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2011,4.203
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2012,4.254
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2013,4.349
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2014,4.288
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2015,4.122
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2016,4.448
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2017,4.451
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2018,4.659
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2019,4.892
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2020,5.123
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2021,4.911
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2022,5.293
+geo,Georgia,GEO,europe,europe_central_asia,upper_middle_income,2023,5.351
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2006,4.535
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2007,5.22
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2008,4.965
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2009,4.198
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2010,4.606
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2011,5.608
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2012,5.057
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2013,4.965
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2014,3.86
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2015,3.986
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2016,4.514
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2017,5.481
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2018,5.004
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2019,4.967
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2020,5.319
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2021,4.378
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2022,4.191
+gha,Ghana,GHA,africa,sub_saharan_africa,lower_middle_income,2023,4.298
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2011,4.045
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2012,3.652
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2013,3.902
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2014,3.412
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2015,3.505
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2016,3.603
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2017,4.874
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2018,5.252
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2019,4.768
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2020,4.972
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2021,4.945
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2022,5.317
+gin,Guinea,GIN,africa,sub_saharan_africa,low_income,2023,4.827
+gmb,Gambia,GMB,africa,sub_saharan_africa,low_income,2017,4.118
+gmb,Gambia,GMB,africa,sub_saharan_africa,low_income,2018,4.922
+gmb,Gambia,GMB,africa,sub_saharan_africa,low_income,2019,5.164
+gmb,Gambia,GMB,africa,sub_saharan_africa,low_income,2022,4.279
+gmb,Gambia,GMB,africa,sub_saharan_africa,low_income,2023,4.691
+grc,Greece,GRC,europe,europe_central_asia,high_income,2005,6.006
+grc,Greece,GRC,europe,europe_central_asia,high_income,2007,6.647
+grc,Greece,GRC,europe,europe_central_asia,high_income,2009,6.039
+grc,Greece,GRC,europe,europe_central_asia,high_income,2010,5.84
+grc,Greece,GRC,europe,europe_central_asia,high_income,2011,5.372
+grc,Greece,GRC,europe,europe_central_asia,high_income,2012,5.096
+grc,Greece,GRC,europe,europe_central_asia,high_income,2013,4.72
+grc,Greece,GRC,europe,europe_central_asia,high_income,2014,4.756
+grc,Greece,GRC,europe,europe_central_asia,high_income,2015,5.623
+grc,Greece,GRC,europe,europe_central_asia,high_income,2016,5.303
+grc,Greece,GRC,europe,europe_central_asia,high_income,2017,5.148
+grc,Greece,GRC,europe,europe_central_asia,high_income,2018,5.409
+grc,Greece,GRC,europe,europe_central_asia,high_income,2019,5.952
+grc,Greece,GRC,europe,europe_central_asia,high_income,2020,5.788
+grc,Greece,GRC,europe,europe_central_asia,high_income,2021,6.104
+grc,Greece,GRC,europe,europe_central_asia,high_income,2022,5.9
+grc,Greece,GRC,europe,europe_central_asia,high_income,2023,5.796
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2006,5.901
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2007,6.33
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2008,6.414
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2009,6.452
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2010,6.29
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2011,5.743
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2012,5.856
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2013,5.985
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2014,6.536
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2015,6.465
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2016,6.359
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2017,6.325
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2018,6.627
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2019,6.262
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2022,6.15
+gtm,Guatemala,GTM,americas,america,upper_middle_income,2023,6.421
+guy,Guyana,GUY,americas,america,upper_middle_income,2007,5.993
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2006,5.511
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2008,5.137
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2009,5.397
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2010,5.643
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2011,5.474
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2012,5.484
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2014,5.458
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2016,5.498
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2017,5.362
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2019,5.659
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2020,5.295
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2021,5.322
+hkg,"Hong Kong, China",HKG,asia,east_asia_pacific,high_income,2022,5.311
+hnd,Honduras,HND,americas,america,lower_middle_income,2006,5.397
+hnd,Honduras,HND,americas,america,lower_middle_income,2007,5.097
+hnd,Honduras,HND,americas,america,lower_middle_income,2008,5.42
+hnd,Honduras,HND,americas,america,lower_middle_income,2009,6.033
+hnd,Honduras,HND,americas,america,lower_middle_income,2010,5.866
+hnd,Honduras,HND,americas,america,lower_middle_income,2011,4.961
+hnd,Honduras,HND,americas,america,lower_middle_income,2012,4.602
+hnd,Honduras,HND,americas,america,lower_middle_income,2013,4.713
+hnd,Honduras,HND,americas,america,lower_middle_income,2014,5.056
+hnd,Honduras,HND,americas,america,lower_middle_income,2015,4.845
+hnd,Honduras,HND,americas,america,lower_middle_income,2016,5.648
+hnd,Honduras,HND,americas,america,lower_middle_income,2017,6.02
+hnd,Honduras,HND,americas,america,lower_middle_income,2018,5.908
+hnd,Honduras,HND,americas,america,lower_middle_income,2019,5.93
+hnd,Honduras,HND,americas,america,lower_middle_income,2021,6.114
+hnd,Honduras,HND,americas,america,lower_middle_income,2022,5.932
+hnd,Honduras,HND,americas,america,lower_middle_income,2023,5.861
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2007,5.821
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2009,5.433
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2010,5.596
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2011,5.385
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2012,6.028
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2013,5.885
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2014,5.381
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2015,5.205
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2016,5.417
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2017,5.343
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2018,5.536
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2019,5.626
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2020,6.508
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2021,6.287
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2022,5.579
+hrv,Croatia,HRV,europe,europe_central_asia,high_income,2023,5.958
+hti,Haiti,HTI,americas,america,low_income,2006,3.754
+hti,Haiti,HTI,americas,america,low_income,2008,3.846
+hti,Haiti,HTI,americas,america,low_income,2010,3.766
+hti,Haiti,HTI,americas,america,low_income,2011,4.845
+hti,Haiti,HTI,americas,america,low_income,2012,4.413
+hti,Haiti,HTI,americas,america,low_income,2013,4.622
+hti,Haiti,HTI,americas,america,low_income,2014,3.889
+hti,Haiti,HTI,americas,america,low_income,2015,3.57
+hti,Haiti,HTI,americas,america,low_income,2016,3.352
+hti,Haiti,HTI,americas,america,low_income,2017,3.824
+hti,Haiti,HTI,americas,america,low_income,2018,3.615
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2005,5.194
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2007,4.954
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2009,4.895
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2010,4.725
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2011,4.918
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2012,4.683
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2013,4.914
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2014,5.181
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2015,5.344
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2016,5.449
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2017,6.065
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2018,5.936
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2019,6
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2020,6.038
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2021,6.227
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2022,5.861
+hun,Hungary,HUN,europe,europe_central_asia,high_income,2023,5.965
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2006,4.947
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2007,5.101
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2008,4.815
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2009,5.472
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2010,5.457
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2011,5.173
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2012,5.368
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2013,5.292
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2014,5.597
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2015,5.043
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2016,5.136
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2017,5.098
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2018,5.34
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2019,5.347
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2020,4.828
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2021,5.433
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2022,5.585
+idn,Indonesia,IDN,asia,east_asia_pacific,lower_middle_income,2023,5.695
+ind,India,IND,asia,south_asia,lower_middle_income,2006,5.348
+ind,India,IND,asia,south_asia,lower_middle_income,2007,5.027
+ind,India,IND,asia,south_asia,lower_middle_income,2008,5.146
+ind,India,IND,asia,south_asia,lower_middle_income,2009,4.522
+ind,India,IND,asia,south_asia,lower_middle_income,2010,4.989
+ind,India,IND,asia,south_asia,lower_middle_income,2011,4.635
+ind,India,IND,asia,south_asia,lower_middle_income,2012,4.72
+ind,India,IND,asia,south_asia,lower_middle_income,2013,4.428
+ind,India,IND,asia,south_asia,lower_middle_income,2014,4.424
+ind,India,IND,asia,south_asia,lower_middle_income,2015,4.342
+ind,India,IND,asia,south_asia,lower_middle_income,2016,4.179
+ind,India,IND,asia,south_asia,lower_middle_income,2017,4.046
+ind,India,IND,asia,south_asia,lower_middle_income,2018,3.818
+ind,India,IND,asia,south_asia,lower_middle_income,2019,3.249
+ind,India,IND,asia,south_asia,lower_middle_income,2020,4.224
+ind,India,IND,asia,south_asia,lower_middle_income,2021,3.558
+ind,India,IND,asia,south_asia,lower_middle_income,2022,3.93
+ind,India,IND,asia,south_asia,lower_middle_income,2023,4.676
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2006,7.144
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2008,7.568
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2009,7.046
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2010,7.257
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2011,7.007
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2012,6.965
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2013,6.76
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2014,7.018
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2015,6.83
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2016,7.041
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2017,7.06
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2018,6.962
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2019,7.255
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2020,7.035
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2021,6.828
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2022,6.87
+irl,Ireland,IRL,europe,europe_central_asia,high_income,2023,6.817
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2005,5.308
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2007,5.336
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2008,5.129
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2011,4.768
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2012,4.609
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2013,5.14
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2014,4.682
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2015,4.75
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2016,4.653
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2017,4.717
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2018,4.278
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2019,5.006
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2020,4.865
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2021,4.788
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2022,4.977
+irn,Iran,IRN,asia,middle_east_north_africa,upper_middle_income,2023,5.004
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2008,4.59
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2009,4.775
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2010,5.065
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2011,4.725
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2012,4.66
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2013,4.725
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2014,4.542
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2015,4.493
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2016,4.413
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2017,4.462
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2018,4.886
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2020,4.785
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2021,5.094
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2022,4.928
+irq,Iraq,IRQ,asia,middle_east_north_africa,upper_middle_income,2023,5.475
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2008,6.888
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2012,7.591
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2013,7.501
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2015,7.498
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2016,7.51
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2017,7.476
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2019,7.533
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2020,7.575
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2021,7.565
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2022,7.449
+isl,Iceland,ISL,europe,europe_central_asia,high_income,2023,7.562
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2006,7.173
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2007,6.841
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2008,7.261
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2009,7.353
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2010,7.359
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2011,7.433
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2012,7.111
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2013,7.321
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2014,7.401
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2015,7.079
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2016,7.159
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2017,7.331
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2018,6.927
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2019,7.332
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2020,7.195
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2021,7.578
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2022,7.662
+isr,Israel,ISR,asia,middle_east_north_africa,high_income,2023,6.783
+ita,Italy,ITA,europe,europe_central_asia,high_income,2005,6.854
+ita,Italy,ITA,europe,europe_central_asia,high_income,2007,6.574
+ita,Italy,ITA,europe,europe_central_asia,high_income,2008,6.78
+ita,Italy,ITA,europe,europe_central_asia,high_income,2009,6.334
+ita,Italy,ITA,europe,europe_central_asia,high_income,2010,6.354
+ita,Italy,ITA,europe,europe_central_asia,high_income,2011,6.057
+ita,Italy,ITA,europe,europe_central_asia,high_income,2012,5.839
+ita,Italy,ITA,europe,europe_central_asia,high_income,2013,6.009
+ita,Italy,ITA,europe,europe_central_asia,high_income,2014,6.027
+ita,Italy,ITA,europe,europe_central_asia,high_income,2015,5.848
+ita,Italy,ITA,europe,europe_central_asia,high_income,2016,5.955
+ita,Italy,ITA,europe,europe_central_asia,high_income,2017,6.199
+ita,Italy,ITA,europe,europe_central_asia,high_income,2018,6.517
+ita,Italy,ITA,europe,europe_central_asia,high_income,2019,6.445
+ita,Italy,ITA,europe,europe_central_asia,high_income,2020,6.488
+ita,Italy,ITA,europe,europe_central_asia,high_income,2021,6.467
+ita,Italy,ITA,europe,europe_central_asia,high_income,2022,6.258
+ita,Italy,ITA,europe,europe_central_asia,high_income,2023,6.245
+jam,Jamaica,JAM,americas,america,upper_middle_income,2006,6.208
+jam,Jamaica,JAM,americas,america,upper_middle_income,2011,5.374
+jam,Jamaica,JAM,americas,america,upper_middle_income,2013,5.709
+jam,Jamaica,JAM,americas,america,upper_middle_income,2014,5.311
+jam,Jamaica,JAM,americas,america,upper_middle_income,2017,5.89
+jam,Jamaica,JAM,americas,america,upper_middle_income,2019,6.309
+jam,Jamaica,JAM,americas,america,upper_middle_income,2020,5.425
+jam,Jamaica,JAM,americas,america,upper_middle_income,2021,5.814
+jam,Jamaica,JAM,americas,america,upper_middle_income,2022,5.87
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2005,6.295
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2007,5.598
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2008,4.93
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2009,6
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2010,5.57
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2011,5.539
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2012,5.132
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2013,5.172
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2014,5.333
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2015,5.405
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2016,5.271
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2017,4.808
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2018,4.639
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2019,4.453
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2020,4.094
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2021,3.909
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2022,4.356
+jor,Jordan,JOR,asia,middle_east_north_africa,upper_middle_income,2023,4.292
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2005,6.516
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2007,6.238
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2008,5.911
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2009,5.845
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2010,6.057
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2011,6.263
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2012,5.968
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2013,5.959
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2014,5.923
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2015,5.88
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2016,5.955
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2017,5.911
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2018,5.794
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2019,5.908
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2020,6.118
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2021,6.091
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2022,6.178
+jpn,Japan,JPN,asia,east_asia_pacific,high_income,2023,5.91
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2006,5.476
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2007,5.719
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2008,5.886
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2009,5.383
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2010,5.514
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2011,5.736
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2012,5.759
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2013,5.835
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2014,5.97
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2015,5.95
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2016,5.534
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2017,5.882
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2018,6.008
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2019,6.272
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2020,6.168
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2021,6.26
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2022,6.006
+kaz,Kazakhstan,KAZ,asia,europe_central_asia,upper_middle_income,2023,6.299
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2006,4.223
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2007,4.576
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2008,4.015
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2009,4.27
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2010,4.256
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2011,4.405
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2012,4.547
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2013,3.795
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2014,4.905
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2015,4.358
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2016,4.396
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2017,4.476
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2018,4.656
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2019,4.619
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2020,4.547
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2021,4.465
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2022,4.448
+ken,Kenya,KEN,africa,sub_saharan_africa,lower_middle_income,2023,4.496
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2006,4.641
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2007,4.698
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2008,4.737
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2009,5.069
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2010,4.996
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2011,4.921
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2012,5.208
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2013,5.402
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2014,5.252
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2015,4.905
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2016,4.857
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2017,5.63
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2018,5.297
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2019,5.685
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2020,6.25
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2021,5.564
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2022,5.668
+kgz,Kyrgyz Republic,KGZ,asia,europe_central_asia,lower_middle_income,2023,5.91
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2006,3.569
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2007,4.156
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2008,4.462
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2009,4.111
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2010,4.141
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2011,4.161
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2012,3.899
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2013,3.674
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2014,3.883
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2015,4.162
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2016,4.461
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2017,4.586
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2018,5.122
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2019,4.998
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2020,4.377
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2021,4.555
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2022,4.25
+khm,Cambodia,KHM,asia,east_asia_pacific,lower_middle_income,2023,4.221
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2006,5.332
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2007,5.767
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2008,5.39
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2009,5.648
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2010,6.116
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2011,6.947
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2012,6.003
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2013,5.959
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2014,5.801
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2015,5.78
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2016,5.971
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2017,5.874
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2018,5.84
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2019,5.903
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2020,5.793
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2021,6.113
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2022,5.95
+kor,South Korea,KOR,asia,east_asia_pacific,high_income,2023,6.112
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2007,5.104
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2008,5.522
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2009,5.891
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2010,5.177
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2011,4.86
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2012,5.64
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2013,6.126
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2014,5
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2015,5.077
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2016,5.759
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2017,6.149
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2018,6.392
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2019,6.425
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2020,6.294
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2021,6.648
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2022,6.16
+kos,Kosovo,KOS,europe,europe_central_asia,upper_middle_income,2023,6.878
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2006,6.076
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2009,6.585
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2010,6.798
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2011,6.378
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2012,6.221
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2013,6.48
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2014,6.18
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2015,6.146
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2016,5.947
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2017,6.094
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2019,6.106
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2022,6.758
+kwt,Kuwait,KWT,asia,middle_east_north_africa,high_income,2023,7.13
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2006,5.076
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2007,5.364
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2008,5.044
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2011,4.704
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2012,4.876
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2017,4.623
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2018,4.859
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2019,5.197
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2020,5.284
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2021,4.927
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2022,4.962
+lao,Lao,LAO,asia,east_asia_pacific,lower_middle_income,2023,5.486
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2005,5.491
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2006,4.653
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2008,4.595
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2009,5.206
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2010,5.032
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2011,5.188
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2012,4.573
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2013,4.983
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2014,5.233
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2015,5.172
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2016,5.271
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2017,5.154
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2018,5.167
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2019,4.024
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2020,2.634
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2021,2.179
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2022,2.352
+lbn,Lebanon,LBN,asia,middle_east_north_africa,upper_middle_income,2023,3.588
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2007,3.701
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2008,4.221
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2010,4.196
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2014,4.571
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2015,2.702
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2016,3.355
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2017,4.424
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2018,4.135
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2019,5.121
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2022,4.042
+lbr,Liberia,LBR,africa,sub_saharan_africa,low_income,2023,4.494
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2012,5.754
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2015,5.615
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2016,5.434
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2017,5.647
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2018,5.494
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2019,5.33
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2022,5.76
+lby,Libya,LBY,africa,middle_east_north_africa,upper_middle_income,2023,5.97
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2006,4.345
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2007,4.415
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2008,4.431
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2009,4.212
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2010,3.977
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2011,4.181
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2012,4.225
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2013,4.365
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2014,4.268
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2015,4.612
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2017,4.331
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2018,4.435
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2019,4.213
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2020,4.778
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2021,4.103
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2022,3.985
+lka,Sri Lanka,LKA,asia,south_asia,upper_middle_income,2023,3.602
+lso,Lesotho,LSO,africa,sub_saharan_africa,lower_middle_income,2011,4.898
+lso,Lesotho,LSO,africa,sub_saharan_africa,lower_middle_income,2016,3.808
+lso,Lesotho,LSO,africa,sub_saharan_africa,lower_middle_income,2017,3.795
+lso,Lesotho,LSO,africa,sub_saharan_africa,lower_middle_income,2019,3.512
+lso,Lesotho,LSO,africa,sub_saharan_africa,lower_middle_income,2022,3.186
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2006,5.954
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2007,5.808
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2008,5.554
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2009,5.467
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2010,5.066
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2011,5.432
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2012,5.771
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2013,5.596
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2014,6.126
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2015,5.711
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2016,5.866
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2017,6.273
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2018,6.309
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2019,6.064
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2020,6.391
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2021,6.865
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2022,7.038
+ltu,Lithuania,LTU,europe,europe_central_asia,high_income,2023,6.553
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2009,6.958
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2010,7.097
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2011,7.101
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2012,6.964
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2013,7.131
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2014,6.891
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2015,6.702
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2016,6.967
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2017,7.061
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2018,7.243
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2019,7.404
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2022,7.228
+lux,Luxembourg,LUX,europe,europe_central_asia,high_income,2023,7.016
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2006,4.71
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2007,4.667
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2008,5.145
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2009,4.669
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2011,4.967
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2012,5.125
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2013,5.07
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2014,5.729
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2015,5.881
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2016,5.94
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2017,5.978
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2018,5.901
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2019,5.97
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2020,6.229
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2021,6.353
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2022,6.055
+lva,Latvia,LVA,europe,europe_central_asia,high_income,2023,6.296
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2010,4.383
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2011,5.085
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2012,4.97
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2013,5.142
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2015,5.163
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2016,5.386
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2017,5.312
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2018,4.897
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2019,5.057
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2020,4.803
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2021,5.326
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2022,4.596
+mar,Morocco,MAR,africa,middle_east_north_africa,lower_middle_income,2023,4.487
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2006,5.102
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2007,4.775
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2008,5.503
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2009,5.554
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2010,5.59
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2011,5.792
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2012,5.996
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2013,5.756
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2014,5.917
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2015,6.017
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2016,5.578
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2017,5.326
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2018,5.682
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2019,5.803
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2020,5.812
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2021,5.959
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2022,5.687
+mda,Moldova,MDA,europe,europe_central_asia,lower_middle_income,2023,5.801
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2006,3.98
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2008,4.64
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2011,4.381
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2012,3.551
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2013,3.816
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2014,3.676
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2015,3.593
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2016,3.663
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2017,4.079
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2018,4.071
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2019,4.339
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2022,4.019
+mdg,Madagascar,MDG,africa,sub_saharan_africa,low_income,2023,4.433
+mdv,Maldives,MDV,asia,south_asia,upper_middle_income,2018,5.198
+mex,Mexico,MEX,americas,america,upper_middle_income,2005,6.581
+mex,Mexico,MEX,americas,america,upper_middle_income,2007,6.525
+mex,Mexico,MEX,americas,america,upper_middle_income,2008,6.829
+mex,Mexico,MEX,americas,america,upper_middle_income,2009,6.963
+mex,Mexico,MEX,americas,america,upper_middle_income,2010,6.802
+mex,Mexico,MEX,americas,america,upper_middle_income,2011,6.91
+mex,Mexico,MEX,americas,america,upper_middle_income,2012,7.32
+mex,Mexico,MEX,americas,america,upper_middle_income,2013,7.443
+mex,Mexico,MEX,americas,america,upper_middle_income,2014,6.68
+mex,Mexico,MEX,americas,america,upper_middle_income,2015,6.236
+mex,Mexico,MEX,americas,america,upper_middle_income,2016,6.824
+mex,Mexico,MEX,americas,america,upper_middle_income,2017,6.41
+mex,Mexico,MEX,americas,america,upper_middle_income,2018,6.55
+mex,Mexico,MEX,americas,america,upper_middle_income,2019,6.432
+mex,Mexico,MEX,americas,america,upper_middle_income,2020,5.964
+mex,Mexico,MEX,americas,america,upper_middle_income,2021,5.991
+mex,Mexico,MEX,americas,america,upper_middle_income,2022,7.038
+mex,Mexico,MEX,americas,america,upper_middle_income,2023,7.006
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2007,4.494
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2009,4.428
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2010,4.18
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2011,4.898
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2012,4.64
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2013,5.186
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2014,5.204
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2015,4.976
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2016,5.346
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2017,5.234
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2018,5.24
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2019,5.015
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2020,5.054
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2021,5.535
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2022,5.167
+mkd,North Macedonia,MKD,europe,europe_central_asia,upper_middle_income,2023,5.403
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2006,4.014
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2008,4.115
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2009,3.977
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2010,3.762
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2011,4.667
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2012,4.313
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2013,3.676
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2014,3.975
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2015,4.582
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2016,4.016
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2017,4.742
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2018,4.416
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2019,4.988
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2020,4.269
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2021,4.113
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2022,4.211
+mli,Mali,MLI,africa,sub_saharan_africa,low_income,2023,4.37
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2009,6.328
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2010,5.774
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2011,6.155
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2012,5.963
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2013,6.38
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2014,6.452
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2015,6.613
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2016,6.591
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2017,6.676
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2018,6.91
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2019,6.733
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2020,6.157
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2021,6.444
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2022,6.299
+mlt,Malta,MLT,europe,europe_central_asia,high_income,2023,6.295
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2012,4.439
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2013,4.176
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2014,4.786
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2015,4.224
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2016,4.623
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2017,4.154
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2018,4.411
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2019,4.434
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2020,4.431
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2021,4.314
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2022,4.359
+mmr,Myanmar,MMR,asia,east_asia_pacific,lower_middle_income,2023,4.391
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2007,5.196
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2009,4.801
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2010,5.455
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2011,5.223
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2012,5.219
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2013,5.074
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2014,5.283
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2015,5.125
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2016,5.304
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2017,5.615
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2018,5.65
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2019,5.386
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2020,5.722
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2022,5.6
+mne,Montenegro,MNE,europe,europe_central_asia,upper_middle_income,2023,5.813
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2007,4.609
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2008,4.493
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2010,4.586
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2011,5.031
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2012,4.885
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2013,4.913
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2014,4.825
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2015,4.983
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2016,5.057
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2017,5.334
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2018,5.465
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2019,5.563
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2020,6.011
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2021,5.721
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2022,5.788
+mng,Mongolia,MNG,asia,east_asia_pacific,lower_middle_income,2023,5.58
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2006,4.595
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2007,4.833
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2008,4.654
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2011,4.971
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2015,4.55
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2017,4.28
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2018,4.654
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2019,4.932
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2021,5.178
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2022,4.74
+moz,Mozambique,MOZ,africa,sub_saharan_africa,low_income,2023,5.704
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2007,4.149
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2008,4.248
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2009,4.5
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2010,4.772
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2011,4.785
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2012,4.673
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2013,4.199
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2014,4.483
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2015,3.923
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2016,4.472
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2017,4.678
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2018,4.314
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2019,4.153
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2022,4.724
+mrt,Mauritania,MRT,africa,sub_saharan_africa,lower_middle_income,2023,4.292
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2011,5.477
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2014,5.648
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2016,5.61
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2017,6.174
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2018,5.882
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2019,6.241
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2020,6.015
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2021,5.949
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2022,5.741
+mus,Mauritius,MUS,africa,sub_saharan_africa,upper_middle_income,2023,5.759
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2006,3.83
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2007,4.891
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2009,5.148
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2011,3.946
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2012,4.279
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2013,4.035
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2014,4.563
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2015,3.868
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2016,3.476
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2017,3.417
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2018,3.335
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2019,3.869
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2021,3.635
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2022,3.356
+mwi,Malawi,MWI,africa,sub_saharan_africa,low_income,2023,3.272
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2006,6.012
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2007,6.239
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2008,5.807
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2009,5.385
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2010,5.58
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2011,5.786
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2012,5.914
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2013,5.77
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2014,5.963
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2015,6.322
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2018,5.339
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2019,5.428
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2020,6.014
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2021,6.01
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2022,6.048
+mys,Malaysia,MYS,asia,east_asia_pacific,upper_middle_income,2023,5.868
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2007,4.886
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2014,4.574
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2017,4.441
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2018,4.834
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2019,4.436
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2020,4.451
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2021,4.491
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2022,4.949
+nam,Namibia,NAM,africa,sub_saharan_africa,upper_middle_income,2023,5.055
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2006,3.737
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2007,4.277
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2008,4.236
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2009,4.267
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2010,4.101
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2011,4.556
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2012,3.798
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2013,3.716
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2014,4.181
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2015,3.671
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2016,4.235
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2017,4.616
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2018,5.164
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2019,5.004
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2022,4.501
+ner,Niger,NER,africa,sub_saharan_africa,low_income,2023,4.609
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2006,4.71
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2007,4.89
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2008,4.939
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2009,4.98
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2010,4.76
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2012,5.493
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2013,4.818
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2015,4.933
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2016,5.22
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2017,5.322
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2018,5.252
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2019,4.266
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2020,5.503
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2021,4.479
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2022,5.294
+nga,Nigeria,NGA,africa,sub_saharan_africa,lower_middle_income,2023,4.869
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2006,4.46
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2007,4.944
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2008,5.104
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2009,5.353
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2010,5.687
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2011,5.386
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2012,5.448
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2013,5.772
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2014,6.275
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2015,5.924
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2016,6.013
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2017,6.476
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2018,5.819
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2019,6.113
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2020,6.287
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2021,6.095
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2022,6.392
+nic,Nicaragua,NIC,americas,america,lower_middle_income,2023,6.362
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2005,7.464
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2007,7.452
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2008,7.631
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2010,7.502
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2011,7.564
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2012,7.471
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2013,7.407
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2014,7.321
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2015,7.324
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2016,7.541
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2017,7.459
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2018,7.463
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2019,7.425
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2020,7.504
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2021,7.314
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2022,7.39
+nld,Netherlands,NLD,europe,europe_central_asia,high_income,2023,7.255
+nor,Norway,NOR,europe,europe_central_asia,high_income,2006,7.416
+nor,Norway,NOR,europe,europe_central_asia,high_income,2008,7.632
+nor,Norway,NOR,europe,europe_central_asia,high_income,2012,7.678
+nor,Norway,NOR,europe,europe_central_asia,high_income,2014,7.444
+nor,Norway,NOR,europe,europe_central_asia,high_income,2015,7.603
+nor,Norway,NOR,europe,europe_central_asia,high_income,2016,7.596
+nor,Norway,NOR,europe,europe_central_asia,high_income,2017,7.579
+nor,Norway,NOR,europe,europe_central_asia,high_income,2018,7.444
+nor,Norway,NOR,europe,europe_central_asia,high_income,2019,7.442
+nor,Norway,NOR,europe,europe_central_asia,high_income,2020,7.29
+nor,Norway,NOR,europe,europe_central_asia,high_income,2021,7.362
+nor,Norway,NOR,europe,europe_central_asia,high_income,2022,7.295
+nor,Norway,NOR,europe,europe_central_asia,high_income,2023,7.249
+npl,Nepal,NPL,asia,south_asia,low_income,2006,4.567
+npl,Nepal,NPL,asia,south_asia,low_income,2007,4.748
+npl,Nepal,NPL,asia,south_asia,low_income,2008,4.441
+npl,Nepal,NPL,asia,south_asia,low_income,2009,4.917
+npl,Nepal,NPL,asia,south_asia,low_income,2010,4.35
+npl,Nepal,NPL,asia,south_asia,low_income,2011,3.809
+npl,Nepal,NPL,asia,south_asia,low_income,2012,4.233
+npl,Nepal,NPL,asia,south_asia,low_income,2013,4.605
+npl,Nepal,NPL,asia,south_asia,low_income,2014,4.975
+npl,Nepal,NPL,asia,south_asia,low_income,2015,4.812
+npl,Nepal,NPL,asia,south_asia,low_income,2016,5.1
+npl,Nepal,NPL,asia,south_asia,low_income,2017,4.737
+npl,Nepal,NPL,asia,south_asia,low_income,2018,4.91
+npl,Nepal,NPL,asia,south_asia,low_income,2019,5.449
+npl,Nepal,NPL,asia,south_asia,low_income,2020,5.982
+npl,Nepal,NPL,asia,south_asia,low_income,2021,4.622
+npl,Nepal,NPL,asia,south_asia,low_income,2022,5.474
+npl,Nepal,NPL,asia,south_asia,low_income,2023,5.389
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2006,7.305
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2007,7.604
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2008,7.381
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2010,7.224
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2011,7.191
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2012,7.25
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2013,7.28
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2014,7.306
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2015,7.418
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2016,7.226
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2017,7.327
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2018,7.37
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2019,7.205
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2020,7.257
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2021,7.137
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2022,6.975
+nzl,New Zealand,NZL,asia,east_asia_pacific,high_income,2023,6.976
+omn,Oman,OMN,asia,middle_east_north_africa,high_income,2011,6.853
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2005,5.225
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2007,5.671
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2008,4.414
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2009,5.208
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2010,5.786
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2011,5.267
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2012,5.132
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2013,5.138
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2014,5.436
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2015,4.823
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2016,5.549
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2017,5.831
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2018,5.472
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2019,4.443
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2020,4.624
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2021,4.487
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2022,4.931
+pak,Pakistan,PAK,asia,south_asia,lower_middle_income,2023,4.549
+pan,Panama,PAN,americas,america,high_income,2006,6.128
+pan,Panama,PAN,americas,america,high_income,2007,6.894
+pan,Panama,PAN,americas,america,high_income,2008,6.931
+pan,Panama,PAN,americas,america,high_income,2009,7.034
+pan,Panama,PAN,americas,america,high_income,2010,7.321
+pan,Panama,PAN,americas,america,high_income,2011,7.248
+pan,Panama,PAN,americas,america,high_income,2012,6.86
+pan,Panama,PAN,americas,america,high_income,2013,6.866
+pan,Panama,PAN,americas,america,high_income,2014,6.631
+pan,Panama,PAN,americas,america,high_income,2015,6.606
+pan,Panama,PAN,americas,america,high_income,2016,6.118
+pan,Panama,PAN,americas,america,high_income,2017,6.568
+pan,Panama,PAN,americas,america,high_income,2018,6.281
+pan,Panama,PAN,americas,america,high_income,2019,6.086
+pan,Panama,PAN,americas,america,high_income,2021,6.553
+pan,Panama,PAN,americas,america,high_income,2022,5.979
+pan,Panama,PAN,americas,america,high_income,2023,6.543
+per,Peru,PER,americas,america,upper_middle_income,2006,4.811
+per,Peru,PER,americas,america,upper_middle_income,2007,5.214
+per,Peru,PER,americas,america,upper_middle_income,2008,5.129
+per,Peru,PER,americas,america,upper_middle_income,2009,5.519
+per,Peru,PER,americas,america,upper_middle_income,2010,5.613
+per,Peru,PER,americas,america,upper_middle_income,2011,5.892
+per,Peru,PER,americas,america,upper_middle_income,2012,5.825
+per,Peru,PER,americas,america,upper_middle_income,2013,5.783
+per,Peru,PER,americas,america,upper_middle_income,2014,5.866
+per,Peru,PER,americas,america,upper_middle_income,2015,5.577
+per,Peru,PER,americas,america,upper_middle_income,2016,5.701
+per,Peru,PER,americas,america,upper_middle_income,2017,5.711
+per,Peru,PER,americas,america,upper_middle_income,2018,5.68
+per,Peru,PER,americas,america,upper_middle_income,2019,5.999
+per,Peru,PER,americas,america,upper_middle_income,2020,4.994
+per,Peru,PER,americas,america,upper_middle_income,2021,5.694
+per,Peru,PER,americas,america,upper_middle_income,2022,5.892
+per,Peru,PER,americas,america,upper_middle_income,2023,5.936
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2006,4.67
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2007,5.074
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2008,4.589
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2009,4.88
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2010,4.942
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2011,4.994
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2012,5.002
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2013,4.977
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2014,5.313
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2015,5.547
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2016,5.431
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2017,5.594
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2018,5.869
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2019,6.268
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2020,5.08
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2021,5.965
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2022,5.995
+phl,Philippines,PHL,asia,east_asia_pacific,lower_middle_income,2023,6.184
+pol,Poland,POL,europe,europe_central_asia,high_income,2005,5.587
+pol,Poland,POL,europe,europe_central_asia,high_income,2007,5.886
+pol,Poland,POL,europe,europe_central_asia,high_income,2009,5.772
+pol,Poland,POL,europe,europe_central_asia,high_income,2010,5.887
+pol,Poland,POL,europe,europe_central_asia,high_income,2011,5.646
+pol,Poland,POL,europe,europe_central_asia,high_income,2012,5.876
+pol,Poland,POL,europe,europe_central_asia,high_income,2013,5.746
+pol,Poland,POL,europe,europe_central_asia,high_income,2014,5.75
+pol,Poland,POL,europe,europe_central_asia,high_income,2015,6.007
+pol,Poland,POL,europe,europe_central_asia,high_income,2016,6.162
+pol,Poland,POL,europe,europe_central_asia,high_income,2017,6.201
+pol,Poland,POL,europe,europe_central_asia,high_income,2018,6.111
+pol,Poland,POL,europe,europe_central_asia,high_income,2019,6.242
+pol,Poland,POL,europe,europe_central_asia,high_income,2020,6.139
+pol,Poland,POL,europe,europe_central_asia,high_income,2021,5.978
+pol,Poland,POL,europe,europe_central_asia,high_income,2022,6.666
+pol,Poland,POL,europe,europe_central_asia,high_income,2023,6.685
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2006,5.405
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2008,5.717
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2010,5.095
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2011,5.22
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2012,4.994
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2013,5.158
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2014,5.127
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2015,5.081
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2016,5.447
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2017,5.711
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2018,5.92
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2019,6.095
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2020,5.768
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2021,6.183
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2022,5.953
+prt,Portugal,PRT,europe,europe_central_asia,high_income,2023,5.954
+pry,Paraguay,PRY,americas,america,upper_middle_income,2006,4.73
+pry,Paraguay,PRY,americas,america,upper_middle_income,2007,5.272
+pry,Paraguay,PRY,americas,america,upper_middle_income,2008,5.57
+pry,Paraguay,PRY,americas,america,upper_middle_income,2009,5.576
+pry,Paraguay,PRY,americas,america,upper_middle_income,2010,5.841
+pry,Paraguay,PRY,americas,america,upper_middle_income,2011,5.677
+pry,Paraguay,PRY,americas,america,upper_middle_income,2012,5.82
+pry,Paraguay,PRY,americas,america,upper_middle_income,2013,5.936
+pry,Paraguay,PRY,americas,america,upper_middle_income,2014,5.119
+pry,Paraguay,PRY,americas,america,upper_middle_income,2015,5.56
+pry,Paraguay,PRY,americas,america,upper_middle_income,2016,5.801
+pry,Paraguay,PRY,americas,america,upper_middle_income,2017,5.713
+pry,Paraguay,PRY,americas,america,upper_middle_income,2019,5.653
+pry,Paraguay,PRY,americas,america,upper_middle_income,2020,5.501
+pry,Paraguay,PRY,americas,america,upper_middle_income,2021,5.576
+pry,Paraguay,PRY,americas,america,upper_middle_income,2022,6.138
+pry,Paraguay,PRY,americas,america,upper_middle_income,2023,6.214
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2006,4.716
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2007,4.151
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2008,4.386
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2009,4.47
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2010,4.703
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2011,4.751
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2012,4.647
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2013,4.844
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2014,4.722
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2015,4.695
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2016,4.907
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2017,4.628
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2018,4.554
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2019,4.483
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2022,4.908
+pse,Palestine,PSE,asia,middle_east_north_africa,lower_middle_income,2023,4.851
+qat,Qatar,QAT,asia,middle_east_north_africa,high_income,2009,6.418
+qat,Qatar,QAT,asia,middle_east_north_africa,high_income,2010,6.85
+qat,Qatar,QAT,asia,middle_east_north_africa,high_income,2011,6.592
+qat,Qatar,QAT,asia,middle_east_north_africa,high_income,2012,6.611
+qat,Qatar,QAT,asia,middle_east_north_africa,high_income,2015,6.375
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2005,5.049
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2007,5.394
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2009,5.368
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2010,4.909
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2011,5.023
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2012,5.167
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2013,5.082
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2014,5.727
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2015,5.777
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2016,5.969
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2017,6.09
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2018,6.151
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2019,6.13
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2020,6.785
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2021,6.549
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2022,6.437
+rou,Romania,ROU,europe,europe_central_asia,upper_middle_income,2023,6.489
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2006,4.964
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2007,5.223
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2008,5.619
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2009,5.158
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2010,5.385
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2011,5.389
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2012,5.621
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2013,5.537
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2014,6.037
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2015,5.996
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2016,5.855
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2017,5.579
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2018,5.514
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2019,5.441
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2020,5.495
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2021,5.448
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2022,6.044
+rus,Russia,RUS,europe,europe_central_asia,upper_middle_income,2023,5.865
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2006,4.215
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2008,4.363
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2009,4.03
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2011,4.097
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2012,3.333
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2013,3.466
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2014,3.596
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2015,3.483
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2016,3.333
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2017,3.108
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2018,3.561
+rwa,Rwanda,RWA,africa,sub_saharan_africa,low_income,2019,3.268
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2005,7.08
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2007,7.267
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2008,6.811
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2009,6.148
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2010,6.307
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2011,6.7
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2012,6.396
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2013,6.495
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2014,6.278
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2015,6.345
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2016,6.474
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2017,6.294
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2018,6.356
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2019,6.561
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2020,6.56
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2021,6.445
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2022,6.382
+sau,Saudi Arabia,SAU,asia,middle_east_north_africa,high_income,2023,6.953
+sdn,Sudan,SDN,africa,sub_saharan_africa,lower_middle_income,2009,4.455
+sdn,Sudan,SDN,africa,sub_saharan_africa,lower_middle_income,2010,4.435
+sdn,Sudan,SDN,africa,sub_saharan_africa,lower_middle_income,2011,4.314
+sdn,Sudan,SDN,africa,sub_saharan_africa,lower_middle_income,2012,4.55
+sdn,Sudan,SDN,africa,sub_saharan_africa,lower_middle_income,2014,4.139
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2006,4.417
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2007,4.68
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2008,4.683
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2009,4.335
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2010,4.372
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2011,3.834
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2012,3.669
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2013,3.647
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2014,4.395
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2015,4.617
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2016,4.595
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2017,4.683
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2018,4.769
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2019,5.489
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2020,4.757
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2021,4.903
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2022,4.907
+sen,Senegal,SEN,africa,sub_saharan_africa,lower_middle_income,2023,5.093
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2006,6.463
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2007,6.834
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2008,6.642
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2009,6.145
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2010,6.531
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2011,6.561
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2013,6.533
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2014,7.062
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2015,6.62
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2016,6.033
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2017,6.378
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2018,6.375
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2019,6.378
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2021,6.587
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2022,6.333
+sgp,Singapore,SGP,asia,east_asia_pacific,high_income,2023,6.654
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2006,3.628
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2007,3.585
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2008,2.997
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2010,4.134
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2011,4.502
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2013,4.514
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2014,4.5
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2015,4.909
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2016,4.733
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2017,4.09
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2018,4.306
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2019,3.447
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2021,3.714
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2022,2.56
+sle,Sierra Leone,SLE,africa,sub_saharan_africa,low_income,2023,3.467
+slv,El Salvador,SLV,americas,america,lower_middle_income,2006,5.701
+slv,El Salvador,SLV,americas,america,lower_middle_income,2007,5.296
+slv,El Salvador,SLV,americas,america,lower_middle_income,2008,5.191
+slv,El Salvador,SLV,americas,america,lower_middle_income,2009,6.839
+slv,El Salvador,SLV,americas,america,lower_middle_income,2010,6.74
+slv,El Salvador,SLV,americas,america,lower_middle_income,2011,4.741
+slv,El Salvador,SLV,americas,america,lower_middle_income,2012,5.934
+slv,El Salvador,SLV,americas,america,lower_middle_income,2013,6.325
+slv,El Salvador,SLV,americas,america,lower_middle_income,2014,5.857
+slv,El Salvador,SLV,americas,america,lower_middle_income,2015,6.018
+slv,El Salvador,SLV,americas,america,lower_middle_income,2016,6.14
+slv,El Salvador,SLV,americas,america,lower_middle_income,2017,6.339
+slv,El Salvador,SLV,americas,america,lower_middle_income,2018,6.241
+slv,El Salvador,SLV,americas,america,lower_middle_income,2019,6.455
+slv,El Salvador,SLV,americas,america,lower_middle_income,2020,5.462
+slv,El Salvador,SLV,americas,america,lower_middle_income,2021,6.431
+slv,El Salvador,SLV,americas,america,lower_middle_income,2022,6.492
+slv,El Salvador,SLV,americas,america,lower_middle_income,2023,6.482
+som,Somalia,SOM,africa,sub_saharan_africa,low_income,2014,5.528
+som,Somalia,SOM,africa,sub_saharan_africa,low_income,2015,5.354
+som,Somalia,SOM,africa,sub_saharan_africa,low_income,2016,4.668
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2007,4.75
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2009,4.38
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2010,4.461
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2011,4.815
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2012,5.155
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2013,5.102
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2014,5.113
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2015,5.318
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2016,5.753
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2017,5.122
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2018,5.936
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2019,6.241
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2020,6.042
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2021,6.245
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2022,6.546
+srb,Serbia,SRB,europe,europe_central_asia,upper_middle_income,2023,6.441
+ssd,South Sudan,SSD,africa,sub_saharan_africa,low_income,2014,3.832
+ssd,South Sudan,SSD,africa,sub_saharan_africa,low_income,2015,4.071
+ssd,South Sudan,SSD,africa,sub_saharan_africa,low_income,2016,2.888
+ssd,South Sudan,SSD,africa,sub_saharan_africa,low_income,2017,2.817
+sur,Suriname,SUR,americas,america,upper_middle_income,2012,6.269
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2006,5.265
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2010,6.052
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2011,5.945
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2012,5.911
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2013,5.937
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2014,6.139
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2015,6.162
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2016,5.993
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2017,6.366
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2018,6.235
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2019,6.243
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2020,6.519
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2021,6.419
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2022,6.091
+svk,Slovak Republic,SVK,europe,europe_central_asia,high_income,2023,6.261
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2006,5.811
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2009,5.83
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2010,6.083
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2011,6.036
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2012,6.063
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2013,5.975
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2014,5.678
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2015,5.741
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2016,5.937
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2017,6.167
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2018,6.249
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2019,6.665
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2020,6.462
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2021,6.761
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2022,6.723
+svn,Slovenia,SVN,europe,europe_central_asia,high_income,2023,6.746
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2005,7.376
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2007,7.241
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2008,7.516
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2009,7.266
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2010,7.496
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2011,7.382
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2012,7.56
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2013,7.434
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2014,7.239
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2015,7.289
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2016,7.369
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2017,7.287
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2018,7.375
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2019,7.398
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2020,7.314
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2021,7.439
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2022,7.431
+swe,Sweden,SWE,europe,europe_central_asia,high_income,2023,7.161
+swz,Eswatini,SWZ,africa,sub_saharan_africa,lower_middle_income,2011,4.867
+swz,Eswatini,SWZ,africa,sub_saharan_africa,lower_middle_income,2018,4.212
+swz,Eswatini,SWZ,africa,sub_saharan_africa,lower_middle_income,2019,4.396
+swz,Eswatini,SWZ,africa,sub_saharan_africa,lower_middle_income,2022,3.502
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2008,5.323
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2009,4.979
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2010,4.465
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2011,4.038
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2012,3.164
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2013,2.688
+syr,Syria,SYR,asia,middle_east_north_africa,low_income,2015,3.462
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2006,3.435
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2007,4.141
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2008,4.632
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2009,3.639
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2010,3.743
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2011,4.393
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2012,4.033
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2013,3.508
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2014,3.46
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2015,4.323
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2016,4.029
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2017,4.559
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2018,4.486
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2019,4.251
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2022,4.397
+tcd,Chad,TCD,africa,sub_saharan_africa,low_income,2023,4.544
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2006,3.202
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2008,2.808
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2011,2.936
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2014,2.839
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2015,3.768
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2016,3.879
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2017,4.361
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2018,4.023
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2019,4.179
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2021,4.037
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2022,4.239
+tgo,Togo,TGO,africa,sub_saharan_africa,low_income,2023,4.365
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2006,5.885
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2007,5.784
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2008,5.636
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2009,5.476
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2010,6.217
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2011,6.664
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2012,6.3
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2013,6.231
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2014,6.985
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2015,6.202
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2016,6.074
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2017,5.939
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2018,6.012
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2019,6.022
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2020,5.885
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2021,5.638
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2022,6.007
+tha,Thailand,THA,asia,east_asia_pacific,upper_middle_income,2023,6.282
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2006,4.613
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2007,4.432
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2008,5.064
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2009,4.575
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2010,4.381
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2011,4.263
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2012,4.497
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2013,4.967
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2014,4.896
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2015,5.124
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2016,5.104
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2017,5.829
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2018,5.497
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2019,5.464
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2020,5.373
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2021,5.287
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2022,5.176
+tjk,Tajikistan,TJK,asia,europe_central_asia,low_income,2023,5.379
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2009,6.568
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2011,5.792
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2012,5.464
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2013,5.392
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2014,5.787
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2015,5.791
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2016,5.887
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2017,5.229
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2018,4.621
+tkm,Turkmenistan,TKM,asia,europe_central_asia,upper_middle_income,2019,5.474
+tto,Trinidad and Tobago,TTO,americas,america,high_income,2006,5.832
+tto,Trinidad and Tobago,TTO,americas,america,high_income,2008,6.696
+tto,Trinidad and Tobago,TTO,americas,america,high_income,2011,6.519
+tto,Trinidad and Tobago,TTO,americas,america,high_income,2013,6.168
+tto,Trinidad and Tobago,TTO,americas,america,high_income,2017,6.192
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2009,5.025
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2010,5.131
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2011,4.876
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2012,4.464
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2013,5.246
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2014,4.764
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2015,5.132
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2016,4.521
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2017,4.124
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2018,4.741
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2019,4.315
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2020,4.731
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2021,4.499
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2022,4.261
+tun,Tunisia,TUN,africa,middle_east_north_africa,lower_middle_income,2023,4.505
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2005,4.719
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2007,5.623
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2008,5.118
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2009,5.213
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2010,5.49
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2011,5.272
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2012,5.309
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2013,4.888
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2014,5.58
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2015,5.514
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2016,5.326
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2017,5.607
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2018,5.186
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2019,4.872
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2020,4.862
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2021,4.367
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2022,5.093
+tur,Turkey,TUR,europe,europe_central_asia,upper_middle_income,2023,5.463
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2006,6.189
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2008,5.548
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2010,6.229
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2011,6.309
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2012,6.126
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2013,6.34
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2014,6.363
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2015,6.45
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2016,6.513
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2017,6.359
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2018,6.467
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2019,6.537
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2020,6.751
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2021,6.247
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2022,6.607
+twn,Taiwan,TWN,asia,east_asia_pacific,high_income,2023,6.655
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2006,3.922
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2007,4.318
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2008,4.385
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2009,3.408
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2010,3.229
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2011,4.074
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2012,4.007
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2013,3.852
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2014,3.483
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2015,3.661
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2016,2.903
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2017,3.347
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2018,3.445
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2019,3.64
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2020,3.786
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2021,3.681
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2022,3.616
+tza,Tanzania,TZA,africa,sub_saharan_africa,low_income,2023,4.042
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2006,3.734
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2007,4.456
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2008,4.569
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2009,4.612
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2010,4.193
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2011,4.826
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2012,4.309
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2013,3.71
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2014,3.77
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2015,4.238
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2016,4.233
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2017,4.001
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2018,4.322
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2019,4.948
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2020,4.641
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2021,4.225
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2022,4.425
+uga,Uganda,UGA,africa,sub_saharan_africa,low_income,2023,4.467
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2006,4.804
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2007,5.252
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2008,5.172
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2009,5.166
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2010,5.058
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2011,5.083
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2012,5.03
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2013,4.711
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2014,4.297
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2015,3.965
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2016,4.029
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2017,4.311
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2018,4.662
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2019,4.702
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2020,5.27
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2021,5.311
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2022,4.637
+ukr,Ukraine,UKR,europe,europe_central_asia,lower_middle_income,2023,4.672
+ury,Uruguay,URY,americas,america,high_income,2006,5.786
+ury,Uruguay,URY,americas,america,high_income,2007,5.694
+ury,Uruguay,URY,americas,america,high_income,2008,5.664
+ury,Uruguay,URY,americas,america,high_income,2009,6.296
+ury,Uruguay,URY,americas,america,high_income,2010,6.062
+ury,Uruguay,URY,americas,america,high_income,2011,6.554
+ury,Uruguay,URY,americas,america,high_income,2012,6.45
+ury,Uruguay,URY,americas,america,high_income,2013,6.444
+ury,Uruguay,URY,americas,america,high_income,2014,6.561
+ury,Uruguay,URY,americas,america,high_income,2015,6.628
+ury,Uruguay,URY,americas,america,high_income,2016,6.171
+ury,Uruguay,URY,americas,america,high_income,2017,6.336
+ury,Uruguay,URY,americas,america,high_income,2018,6.372
+ury,Uruguay,URY,americas,america,high_income,2019,6.6
+ury,Uruguay,URY,americas,america,high_income,2020,6.31
+ury,Uruguay,URY,americas,america,high_income,2021,6.502
+ury,Uruguay,URY,americas,america,high_income,2022,6.671
+ury,Uruguay,URY,americas,america,high_income,2023,6.662
+usa,USA,USA,americas,america,high_income,2006,7.182
+usa,USA,USA,americas,america,high_income,2007,7.513
+usa,USA,USA,americas,america,high_income,2008,7.28
+usa,USA,USA,americas,america,high_income,2009,7.158
+usa,USA,USA,americas,america,high_income,2010,7.164
+usa,USA,USA,americas,america,high_income,2011,7.115
+usa,USA,USA,americas,america,high_income,2012,7.026
+usa,USA,USA,americas,america,high_income,2013,7.249
+usa,USA,USA,americas,america,high_income,2014,7.151
+usa,USA,USA,americas,america,high_income,2015,6.864
+usa,USA,USA,americas,america,high_income,2016,6.804
+usa,USA,USA,americas,america,high_income,2017,6.992
+usa,USA,USA,americas,america,high_income,2018,6.883
+usa,USA,USA,americas,america,high_income,2019,6.944
+usa,USA,USA,americas,america,high_income,2020,7.028
+usa,USA,USA,americas,america,high_income,2021,6.959
+usa,USA,USA,americas,america,high_income,2022,6.693
+usa,USA,USA,americas,america,high_income,2023,6.521
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2006,5.232
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2008,5.311
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2009,5.261
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2010,5.095
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2011,5.739
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2012,6.019
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2013,5.94
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2014,6.049
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2015,5.972
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2016,5.893
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2017,6.421
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2018,6.205
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2019,6.154
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2020,5.842
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2021,6.185
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2022,6.016
+uzb,Uzbekistan,UZB,asia,europe_central_asia,lower_middle_income,2023,6.385
+ven,Venezuela,VEN,americas,america,upper_middle_income,2005,7.17
+ven,Venezuela,VEN,americas,america,upper_middle_income,2006,6.525
+ven,Venezuela,VEN,americas,america,upper_middle_income,2008,6.258
+ven,Venezuela,VEN,americas,america,upper_middle_income,2009,7.189
+ven,Venezuela,VEN,americas,america,upper_middle_income,2010,7.478
+ven,Venezuela,VEN,americas,america,upper_middle_income,2011,6.58
+ven,Venezuela,VEN,americas,america,upper_middle_income,2012,7.067
+ven,Venezuela,VEN,americas,america,upper_middle_income,2013,6.553
+ven,Venezuela,VEN,americas,america,upper_middle_income,2014,6.136
+ven,Venezuela,VEN,americas,america,upper_middle_income,2015,5.569
+ven,Venezuela,VEN,americas,america,upper_middle_income,2016,4.041
+ven,Venezuela,VEN,americas,america,upper_middle_income,2017,5.071
+ven,Venezuela,VEN,americas,america,upper_middle_income,2018,5.006
+ven,Venezuela,VEN,americas,america,upper_middle_income,2019,5.081
+ven,Venezuela,VEN,americas,america,upper_middle_income,2020,4.574
+ven,Venezuela,VEN,americas,america,upper_middle_income,2021,5.108
+ven,Venezuela,VEN,americas,america,upper_middle_income,2022,5.949
+ven,Venezuela,VEN,americas,america,upper_middle_income,2023,5.765
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2006,5.294
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2007,5.422
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2008,5.48
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2009,5.304
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2010,5.296
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2011,5.767
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2012,5.535
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2013,5.023
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2014,5.085
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2015,5.076
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2016,5.062
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2017,5.175
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2018,5.296
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2019,5.467
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2020,5.462
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2021,5.54
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2022,6.267
+vnm,Vietnam,VNM,asia,east_asia_pacific,lower_middle_income,2023,6.325
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2007,4.477
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2009,4.809
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2010,4.35
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2011,3.746
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2012,4.061
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2013,4.218
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2014,3.968
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2015,2.983
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2016,3.826
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2017,3.254
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2018,3.058
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2019,4.197
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2022,3.59
+yem,Yemen,YEM,asia,middle_east_north_africa,low_income,2023,3.532
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2006,5.084
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2007,5.204
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2008,5.346
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2009,5.218
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2010,4.652
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2011,4.931
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2012,5.134
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2013,3.661
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2014,4.828
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2015,4.887
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2016,4.77
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2017,4.514
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2018,4.884
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2019,5.035
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2020,4.947
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2021,5.599
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2022,5.581
+zaf,South Africa,ZAF,africa,sub_saharan_africa,upper_middle_income,2023,5.076
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2006,4.824
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2007,3.998
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2008,4.73
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2009,5.26
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2011,4.999
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2012,5.013
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2013,5.244
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2014,4.346
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2015,4.843
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2016,4.348
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2017,3.933
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2018,4.041
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2019,3.307
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2020,4.838
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2021,3.082
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2022,3.728
+zmb,Zambia,ZMB,africa,sub_saharan_africa,lower_middle_income,2023,3.686
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2006,3.826
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2007,3.28
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2008,3.174
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2009,4.056
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2010,4.682
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2011,4.846
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2012,4.955
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2013,4.69
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2014,4.184
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2015,3.703
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2016,3.735
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2017,3.638
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2018,3.616
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2019,2.694
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2020,3.16
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2021,3.155
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2022,3.296
+zwe,Zimbabwe,ZWE,africa,sub_saharan_africa,lower_middle_income,2023,3.572
